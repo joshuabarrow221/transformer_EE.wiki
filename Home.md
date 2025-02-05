@@ -14,3 +14,12 @@ Transformer_EE is a lightweight framework used to train transformer-encoder base
 ### What can transformer_EE do?
 
 transformer_EE is primarily used to predict the energy of neutrinos and leptons (two target variables). By default, for muon neutrino charged current events, it predicts the energy of both the incoming neutrinos and the outgoing muons. For neutrino neutral current events, it predicts the energy of the incoming and outgoing neutrinos.
+
+### Code structure of transformer_EE
+
+Under the transformer_EE directory, there are a few scripts and a directory named transformer_ee.
+* train_script.py: An example script to run a demo.
+* batch_train_script.py: An example to run a number of trainings with different configurations.
+* model_export.py: A script to export the model to a TorchScript file for deployment in other platform (e.g. C++)
+* transformer_ee source code directory of Transformer_EE package.
+
