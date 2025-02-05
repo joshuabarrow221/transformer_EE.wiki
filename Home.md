@@ -21,5 +21,8 @@ Under the transformer_EE directory, there are a few scripts and a directory name
 * train_script.py: An example script to run a demo.
 * batch_train_script.py: An example to run a number of trainings with different configurations.
 * model_export.py: A script to export the model to a TorchScript file for deployment in other platform (e.g. C++)
-* transformer_ee source code directory of Transformer_EE package.
+* transformer_ee: source code directory of Transformer_EE package.
 
+The transformer_ee directory contains a few subdirectories:
+* config: stores the configuration files in JSON format read by the training scripts.
+* dataloader: source code of dataloader used by transformer_EE. The acceptable format of dataset files are CSV files or compressed CSV files(xz format). There are two dataframe available: 1. Pandas 2. Polars. Our performance benchmark shows that Polars uses much less memory, which allow us to use more workers (processes in PyTorch dataloader). Both the Pandas and Polars dataloader perform preprocessing of input data from CSV files, which includes computation of input mean and standard deviation and normalization of variables.
